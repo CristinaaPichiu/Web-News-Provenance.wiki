@@ -25,7 +25,7 @@ This document outlines the key milestones and progress made in the **Web-News-Pr
 
 ---
 
-## **🚀 Feature Implementations**
+## **🚀 Implementations**
 -  **Enhanced application functionalities and added tests** – Improved overall system reliability.
 - **Developed authentication and dashboard UI components** – Built a user-friendly authentication system.
 -  **Implemented an improved search mechanism for articles** – Enabled advanced search filtering.
