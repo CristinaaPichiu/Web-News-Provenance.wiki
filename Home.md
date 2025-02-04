@@ -46,4 +46,12 @@ This document outlines the key milestones and progress made in the **Web-News-Pr
 
 ---
 
-This document highlights the major advancements in the **Web-News-Provenance** project. The focus remains on **scalability, security, and an improved user experience.** 🚀  
+# Deliverables
+1. A public wiki associated - the current wiki page.
+2. A general (service-oriented) architecture of the Web application  - diagrams in scholarly.html
+3. An OpenAPI specification regarding the REST API - in openapi.yaml
+4. A Scholarly HTML - in scholarly folder
+5. A fully implemented and deployed - fuseki and backend deployed on ec2 - Amazon Linux instance
+
+
+
